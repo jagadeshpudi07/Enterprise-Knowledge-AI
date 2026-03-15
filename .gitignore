@@ -1,0 +1,29 @@
+# Environment variables (Critical)
+backend/.env
+.env
+
+# Python
+.venv/
+env/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/models_list.txt
+backend/debug_qa.py
+backend/list_models.py
+
+# Local Vector Database
+backend/vector_db/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# IDE / Misc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

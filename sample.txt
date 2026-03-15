@@ -1,0 +1,1 @@
+The Enterprise AI Assistant is a secure platform to interact with corporate knowledge bases. It uses FAISS for vector storage and OpenAI for generating answers. The system is designed to provide high-quality semantic search and Conversational RAG capabilities.
